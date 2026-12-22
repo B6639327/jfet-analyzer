@@ -7,15 +7,16 @@ Repository รายบุคคลวิชา **ENG29 2121 Computer Programmin
 
 Repository URL: **https://github.com/B6639327/jfet-analyzer**
 
+เว็บแอปออนไลน์ (GitHub Pages): **https://b6639327.github.io/jfet-analyzer/**
+
 ---
 
 ## Lab 06 — FET Bias & Q-Point Analyzer (Web UI)
 
 ### วิธีเปิดใช้งาน (ไม่ต้องติดตั้งอะไร)
 
-1. ดาวน์โหลด/Clone repository นี้
-2. เปิดไฟล์ **`index.html`** ที่อยู่โฟลเดอร์หลักด้วยเบราว์เซอร์ (ดับเบิลคลิก หรือคลิกขวา → Open with → Microsoft Edge / Google Chrome)
-3. ไม่ต้องมีเซิร์ฟเวอร์ ไม่ต้องต่ออินเทอร์เน็ต ไม่มี Backend/CDN/แพ็กเกจภายนอก — ไฟล์ `index.html` เดียวมี HTML + CSS + JavaScript ครบ (ทดสอบผ่าน `file://` และโหมด offline)
+1. เปิดเว็บแอปออนไลน์ได้ทันทีที่ **https://b6639327.github.io/jfet-analyzer/** — หรือดาวน์โหลด/Clone repository นี้แล้วเปิดไฟล์ **`index.html`** ที่อยู่โฟลเดอร์หลักด้วยเบราว์เซอร์ (ดับเบิลคลิก หรือคลิกขวา → Open with → Microsoft Edge / Google Chrome)
+2. ไม่ต้องมีเซิร์ฟเวอร์ ไม่ต้องต่ออินเทอร์เน็ต ไม่มี Backend/CDN/แพ็กเกจภายนอก — ไฟล์ `index.html` เดียวมี HTML + CSS + JavaScript ครบ (ทดสอบผ่าน `file://` และโหมด offline)
 
 > ทางเลือก: ถ้าต้องการรันผ่าน local server ก็ใช้ `python -m http.server 8000` แล้วเปิด `http://localhost:8000/` ได้เช่นกัน
 

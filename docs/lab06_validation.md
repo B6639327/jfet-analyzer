@@ -5,7 +5,8 @@
 พร้อมการเชื่อมโยงข้อกำหนด ER-01…ER-06 และวิธีตรวจซ้ำ
 
 - Repository: https://github.com/B6639327/jfet-analyzer
-- วิธีเปิดแอป: เปิดไฟล์ [`index.html`](../index.html) ด้วยเบราว์เซอร์โดยตรง (ออฟไลน์ ไม่ต้องติดตั้งเซิร์ฟเวอร์)
+- เว็บแอปออนไลน์ (GitHub Pages): https://b6639327.github.io/jfet-analyzer/
+- วิธีเปิดแอป: เปิดไฟล์ [`index.html`](../index.html) ด้วยเบราว์เซอร์โดยตรง (ออฟไลน์ ไม่ต้องติดตั้งเซิร์ฟเวอร์) หรือเปิดผ่านเว็บแอปออนไลน์ด้านบน
 - วันที่ตรวจ: 22 ธันวาคม 2569
 - ผลการรัน Regression Tests ล่าสุด: **19/19 OK** (`python -m unittest discover -s tests -v`)
 - ภาพหลักฐานจาก Web UI จริง (แคปเจอร์ด้วย Microsoft Edge จาก `index.html`):
